@@ -1,0 +1,381 @@
+
+<html>
+<head>
+
+<title>Published Books | Austa Publication</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#f5f7fb;
+color:#333;
+}
+
+/* Hero */
+
+.hero{
+background:linear-gradient(135deg,#6a11cb,#2575fc);
+padding:100px 20px;
+text-align:center;
+color:white;
+}
+
+.hero h1{
+font-size:3rem;
+margin-bottom:15px;
+}
+
+.hero p{
+max-width:700px;
+margin:auto;
+font-size:18px;
+}
+
+/* Search */
+
+.search-section{
+padding:40px 20px;
+text-align:center;
+}
+
+.search-box{
+max-width:600px;
+margin:auto;
+}
+
+.search-box input{
+width:100%;
+padding:15px 20px;
+border:none;
+border-radius:50px;
+font-size:16px;
+outline:none;
+box-shadow:0 5px 20px rgba(0,0,0,0.1);
+}
+
+/* Books */
+
+.container{
+width:90%;
+max-width:1300px;
+margin:auto;
+}
+
+.books-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+padding-bottom:80px;
+}
+
+.book-card{
+background:white;
+border-radius:20px;
+overflow:hidden;
+box-shadow:0 10px 25px rgba(0,0,0,0.08);
+transition:.4s;
+}
+
+.book-card:hover{
+transform:translateY(-10px);
+}
+
+.book-card img{
+width:100%;
+height:350px;
+object-fit:cover;
+}
+
+.book-content{
+padding:20px;
+}
+
+.book-content h3{
+margin-bottom:10px;
+color:#6a11cb;
+}
+
+.book-content p{
+font-size:14px;
+margin-bottom:8px;
+}
+
+.btn{
+display:inline-block;
+margin-top:10px;
+padding:10px 22px;
+background:#6a11cb;
+color:white;
+text-decoration:none;
+border-radius:30px;
+transition:.3s;
+}
+
+.btn:hover{
+background:#2575fc;
+}
+
+/* Footer */
+
+footer{
+background:#111;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+/* Mobile */
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:2.2rem;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Hero -->
+
+<section class="hero">
+
+<h1>Our Published Books</h1>
+
+<p>
+Explore inspiring books, anthologies, poetry collections,
+and literary works published by Austa Publication.
+</p>
+
+</section>
+
+<!-- Search -->
+
+<section class="search-section">
+
+<div class="search-box">
+<input type="text" id="searchInput"
+placeholder="Search Book Title..."
+onkeyup="searchBooks()">
+</div>
+
+</section>
+
+<!-- Books Gallery -->
+
+<div class="container">
+
+<div class="books-grid" id="booksGrid">
+
+<!-- Book 1 -->
+
+<div class="book-card">
+
+<img src="C:\Users\vivek\Downloads\unstoppable.jpeg" alt="Book Cover">
+
+<div class="book-content">
+
+<h3>Unstoppable You</h3>
+
+<p><strong>Author:</strong> Pallavi Bohra Purohit</p>
+
+<p><strong>Genre:</strong> Motivation</p>
+
+<a href="#" class="btn">View Details</a>
+
+</div>
+
+</div>
+
+<!-- Book 2 -->
+
+<div class="book-card">
+
+<img src="C:\Users\vivek\Downloads\over.jpeg" alt="Book Cover">
+
+<div class="book-content">
+
+<h3>Overthinking At 2pm</h3>
+
+<p><strong>Author:</strong> saurashis dutta</p>
+
+<p><strong>Genre:</strong> Anthology</p>
+
+<a href="#" class="btn">View Details</a>
+
+</div>
+
+</div>
+
+<!-- Book 3 -->
+
+<div class="book-card">
+
+<img src="C:\Users\vivek\Downloads\unkahe.jpeg" alt="Book Cover">
+
+<div class="book-content">
+
+<h3>"ठहरे वक्त के बहते किस्से"</h3>
+
+<p><strong>Author:</strong> Dr. Priti Choubisa</p>
+
+<p><strong>Genre:</strong> Poetry</p>
+
+<a href="#" class="btn">View Details</a>
+
+</div>
+
+</div>
+
+<!-- Book 4 -->
+
+<div class="book-card">
+
+<img src="C:\Users\vivek\Downloads\antermn.jpeg" alt="Book Cover">
+
+<div class="book-content">
+
+<h3>अंतर्मन</h3>
+
+<p><strong>Author:</strong> Shweta Pandey</p>
+
+<p><strong>Genre:</strong> Poetry </p>
+
+<a href="#" class="btn">View Details</a>
+
+</div>
+
+</div>
+
+<!-- Book 5 -->
+
+<div class="book-card">
+
+<img src="C:\Users\vivek\Downloads\delhi.jpeg" alt="Book Cover">
+
+<div class="book-content">
+
+<h3>Architecture Lagecy of Delhi</h3>
+
+<p><strong>Author:</strong> Goverdhan Thapliyal</p>
+
+<p><strong>Genre:</strong> Stories</p>
+
+<a href="#" class="btn">View Details</a>
+
+</div>
+
+</div>
+
+<!-- Book 6 -->
+
+<div class="book-card">
+
+<img src="C:\Users\vivek\Downloads\end.jpeg" alt="Book Cover">
+
+<div class="book-content">
+
+<h3>End Of US</h3>
+
+<p><strong>Author:</strong> Saurashis Dutta</p>
+
+<p><strong>Genre:</strong> Story</p>
+
+<a href="#" class="btn">View Details</a>
+
+</div>
+
+</div>
+<!-- Book 7 -->
+
+<div class="book-card">
+
+<img src="C:\Users\vivek\Downloads\bharat.jpeg" alt="Book Cover">
+
+<div class="book-content">
+
+<h3>भारत दर्शन</h3>
+
+<p><strong>Author:</strong> Dr. Govind Kumar</p>
+
+<p><strong>Genre:</strong> Story</p>
+
+<a href="#" class="btn">View Details</a>
+
+</div>
+
+</div>
+<!-- Book 8 -->
+
+<div class="book-card">
+
+<img src="C:\Users\vivek\Downloads\ankita.jpeg" alt="Book Cover">
+
+<div class="book-content">
+
+<h3>মৌন হৃদয়ৰ বেদনা</h3>
+
+<p><strong>Author:</strong> Ankita Sharma</p>
+
+<p><strong>Genre:</strong> Story</p>
+
+<a href="#" class="btn">View Details</a>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Footer -->
+
+<footer>
+
+<p>
+© 2026 Austa Publication | All Rights Reserved
+</p>
+
+</footer>
+
+<script>
+
+function searchBooks(){
+
+let input =
+document.getElementById("searchInput").value.toLowerCase();
+
+let cards =
+document.querySelectorAll(".book-card");
+
+cards.forEach(card=>{
+
+let title =
+card.querySelector("h3").innerText.toLowerCase();
+
+if(title.includes(input)){
+card.style.display="block";
+}
+else{
+card.style.display="none";
+}
+
+});
+
+}
+
+</script>
+
+</body>
+</html>

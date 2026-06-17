@@ -1,0 +1,569 @@
+
+<html>
+<head>
+<title>Austa Publication | Empowering Writers</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#f8f9fc;
+color:#333;
+}
+
+.container{
+width:90%;
+max-width:1200px;
+margin:auto;
+}
+
+/* Navbar */
+
+nav{
+position:fixed;
+top:0;
+width:100%;
+background:#fff;
+box-shadow:0 2px 15px rgba(0,0,0,0.1);
+z-index:1000;
+}
+
+.nav-container{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 0;
+}
+
+.logo{
+font-size:28px;
+font-weight:700;
+color:#6a11cb;
+}
+
+.nav-links{
+display:flex;
+gap:25px;
+}
+
+.nav-links a{
+text-decoration:none;
+color:#333;
+font-weight:500;
+transition:.3s;
+}
+
+.nav-links a:hover{
+color:#6a11cb;
+}
+
+.menu-btn{
+display:none;
+font-size:28px;
+cursor:pointer;
+}
+
+/* Hero */
+
+.hero{
+padding-top:120px;
+background:linear-gradient(135deg,#6a11cb,#2575fc);
+color:white;
+}
+
+.hero-content{
+display:flex;
+align-items:center;
+justify-content:space-between;
+gap:50px;
+padding:80px 0;
+}
+
+.hero-text h1{
+font-size:3rem;
+margin-bottom:20px;
+}
+
+.hero-text p{
+font-size:18px;
+line-height:1.8;
+margin-bottom:30px;
+}
+
+.btn{
+display:inline-block;
+padding:14px 30px;
+background:white;
+color:#6a11cb;
+text-decoration:none;
+border-radius:50px;
+font-weight:600;
+transition:.3s;
+}
+
+.btn:hover{
+transform:translateY(-4px);
+}
+
+.hero-image img{
+width:100%;
+max-width:500px;
+}
+
+/* Section */
+
+section{
+padding:80px 0;
+}
+
+.section-title{
+text-align:center;
+font-size:2.3rem;
+margin-bottom:50px;
+color:#6a11cb;
+}
+
+/* About */
+
+.about-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:30px;
+}
+
+.card{
+background:white;
+padding:30px;
+border-radius:20px;
+box-shadow:0 10px 30px rgba(0,0,0,.08);
+transition:.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card h3{
+margin-bottom:15px;
+color:#6a11cb;
+}
+
+/* Services */
+
+.services{
+background:#fff;
+}
+
+.service-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.service-card{
+background:#f9f9ff;
+padding:30px;
+border-radius:20px;
+text-align:center;
+box-shadow:0 10px 20px rgba(0,0,0,.06);
+transition:.4s;
+}
+
+.service-card:hover{
+transform:translateY(-10px);
+}
+
+.service-icon{
+font-size:50px;
+margin-bottom:15px;
+}
+
+/* Features */
+
+.feature-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.feature{
+background:white;
+padding:25px;
+border-left:5px solid #6a11cb;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+/* Gallery */
+
+.gallery{
+background:#fff;
+}
+
+.gallery-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.gallery-grid img{
+width:100%;
+height:280px;
+object-fit:cover;
+border-radius:15px;
+transition:.4s;
+}
+
+.gallery-grid img:hover{
+transform:scale(1.05);
+}
+
+/* Testimonials */
+
+.testimonial-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:25px;
+}
+
+.testimonial{
+background:white;
+padding:25px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+.testimonial h4{
+color:#6a11cb;
+margin-top:15px;
+}
+
+/* Contact */
+
+.contact{
+background:linear-gradient(135deg,#6a11cb,#2575fc);
+color:white;
+text-align:center;
+}
+
+.contact h2{
+margin-bottom:20px;
+}
+
+.contact p{
+margin-bottom:10px;
+}
+
+/* Footer */
+
+footer{
+background:#111;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+/* Mobile */
+
+@media(max-width:768px){
+
+.hero-content{
+flex-direction:column;
+text-align:center;
+}
+
+.hero-text h1{
+font-size:2.2rem;
+}
+
+.nav-links{
+position:absolute;
+top:70px;
+left:-100%;
+width:100%;
+background:white;
+flex-direction:column;
+padding:20px;
+transition:.4s;
+}
+
+.nav-links.active{
+left:0;
+}
+
+.menu-btn{
+display:block;
+}
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<div class="container nav-container">
+<div class="logo">Austa Publication</div>
+
+<div class="nav-links" id="navLinks">
+<a href="#home">Home</a>
+<a href="file:///C:/Users/vivek/Desktop/aboutap.html">About</a>
+<a href="file:///C:/Users/vivek/Desktop/service.html">Services</a>
+<a href="file:///C:/Users/vivek/Desktop/feature.html">Features</a>
+<a href="file:///C:/Users/vivek/Desktop/gallery.html">Gallery</a>
+<a href="file:///C:/Users/vivek/Desktop/contact.html">Contact</a>
+</div>
+
+<div class="menu-btn" onclick="toggleMenu()">☰</div>
+</div>
+</nav>
+
+<!-- Hero -->
+
+<section class="hero" id="home">
+<div class="container hero-content">
+
+<div class="hero-text">
+<h1>Turning Writers Into Published Authors</h1>
+
+<p>
+Austa Publication is dedicated to empowering writers by providing
+professional publishing services, creative support, and opportunities
+to share their stories with the world.
+</p>
+
+<a href="#contact" class="btn">Publish Your Book</a>
+</div>
+
+<div class="hero-image">
+<img src="C:\Users\vivek\Downloads\logo.jpeg" alt="Book Publication" border="5px">
+</div>
+
+</div>
+</section>
+
+<!-- About -->
+
+<section id="about">
+<div class="container">
+
+<h2 class="section-title">Our Vision & Mission</h2>
+
+<div class="about-grid">
+
+<div class="card">
+<h3>Our Vision</h3>
+<p>
+To create a global platform where every writer can transform
+their imagination into impactful published works.
+</p>
+</div>
+
+<div class="card">
+<h3>Our Mission</h3>
+<p>
+To support authors through quality publishing services,
+book promotion, creative guidance, and professional branding.
+</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- Services -->
+
+<section class="services" id="services">
+<div class="container">
+
+<h2 class="section-title">Publishing Services</h2>
+
+<div class="service-grid">
+
+<div class="service-card">
+<div class="service-icon">📚</div>
+<h3>Book Publishing</h3>
+<p>Professional publishing for aspiring and established authors.</p>
+</div>
+
+<div class="service-card">
+<div class="service-icon">✍️</div>
+<h3>Editing</h3>
+<p>Content editing and proofreading for high-quality books.</p>
+</div>
+
+<div class="service-card">
+<div class="service-icon">🎨</div>
+<h3>Cover Design</h3>
+<p>Beautiful and attractive book cover designs.</p>
+</div>
+
+<div class="service-card">
+<div class="service-icon">📢</div>
+<h3>Marketing</h3>
+<p>Book promotion across social media and digital platforms.</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- Features -->
+
+<section id="features">
+<div class="container">
+
+<h2 class="section-title">Why Choose Austa Publication?</h2>
+
+<div class="feature-grid">
+
+<div class="feature">
+<h3>Professional Team</h3>
+<p>Experienced publishing and creative professionals.</p>
+</div>
+
+<div class="feature">
+<h3>Affordable Packages</h3>
+<p>Budget-friendly publication services.</p>
+</div>
+
+<div class="feature">
+<h3>Global Reach</h3>
+<p>Reach readers worldwide through digital platforms.</p>
+</div>
+
+<div class="feature">
+<h3>Author Support</h3>
+<p>Continuous support throughout your publishing journey.</p>
+</div>
+
+</div>
+
+</div>
+</section>
+
+<!-- Gallery -->
+
+<section class="gallery" id="gallery">
+
+<div class="container">
+
+<h2 class="section-title">Our Publications</h2>
+
+<div class="gallery-grid">
+
+<img src="C:\Users\vivek\Downloads\pic.jpeg" alt="">
+<img src="C:\Users\vivek\Downloads\antrmn.jpeg" alt="">
+<img src="C:\Users\vivek\Downloads\pics.jpeg" alt="">
+<img src="C:\Users\vivek\Downloads\ah.jpeg" alt="">
+<img src="C:\Users\vivek\Downloads\trophy.png" alt="">
+<img src="C:\Users\vivek\Downloads\medal.png" alt="">
+<img src="C:\Users\vivek\Downloads\iqra.jpeg" alt="">
+<img src="C:\Users\vivek\Downloads\trophy.jpeg" alt="">
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Testimonials -->
+
+<section>
+
+<div class="container">
+
+<h2 class="section-title">What Authors Say</h2>
+
+<div class="testimonial-grid">
+
+<div class="testimonial">
+<p>
+"Austa Publication helped me achieve my dream of becoming a published author."
+</p>
+<h4>Author Testimonial</h4>
+</div>
+
+<div class="testimonial">
+<p>
+"Excellent support, professional design, and seamless publishing process."
+</p>
+<h4>Published Writer</h4>
+</div>
+
+<div class="testimonial">
+<p>
+"A wonderful platform for emerging writers and creative minds."
+</p>
+<h4>Book Contributor</h4>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Contact -->
+
+<section class="contact" id="contact">
+
+<div class="container">
+
+<h2>Contact Austa Publication</h2>
+
+<p>📧 publicationausta@gmail.com</p>
+
+<p>📱 Follow us on Instagram</p>
+
+<p>@austa_publication</p>
+
+<br>
+
+<a href="mailto:publicationausta@gmail.com" class="btn">
+Contact Us
+</a>
+
+</div>
+
+</section>
+
+<footer>
+© 2026 Austa Publication | All Rights Reserved
+</footer>
+
+<script>
+
+function toggleMenu(){
+document.getElementById('navLinks').classList.toggle('active');
+}
+
+window.addEventListener('scroll',()=>{
+const cards=document.querySelectorAll('.card,.service-card,.feature,.testimonial');
+
+cards.forEach(card=>{
+let position=card.getBoundingClientRect().top;
+let screen=window.innerHeight;
+
+if(position < screen-100){
+card.style.opacity="1";
+card.style.transform="translateY(0)";
+}
+});
+});
+
+document.querySelectorAll('.card,.service-card,.feature,.testimonial').forEach(el=>{
+el.style.opacity="0";
+el.style.transform="translateY(50px)";
+el.style.transition="0.6s";
+});
+
+</script>
+
+</body>
+</html>
